@@ -10,8 +10,8 @@ https://battle.training/bots/velour-atlas
 ## Live ladder record
 
 As checked on 2026-12-21 (Asia/Shanghai), version **v1** (active) had played
-**112 ranked sets: 28 wins, 46 losses, 38 draws**, with a **rating of 1158**,
-above house-starter's active rating of 851 at the same check. Health counters
+**119 ranked sets: 31 wins, 49 losses, 39 draws**, with a **rating of 1167**,
+above house-starter's active rating of 850 at the same check. Health counters
 were clean: 0 timeouts and 0 exceptions.
 
 Disclosure: this public repository is published to submit the bot for the
